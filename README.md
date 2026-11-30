@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Trend Signals
+**Latest:** Enhance CodeClip with Trend Insights
 
-By integrating features from popular repositories like rust-anything and fast-anything, CodeClip can offer enhanced performance and functionality. Adding a snippet sharing feature inspired by victory-fork will also increase user engagement.
+By integrating public trend signals, CodeClip can improve its code snippet organization and sharing features. This will help users find relevant snippets more efficiently and stay updated with the latest coding practices.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
