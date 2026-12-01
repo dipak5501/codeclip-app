@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Public Trend Signals
 
-By incorporating features from trending projects, CodeClip can improve its code snippet management capabilities and user experience. These improvements will make it more efficient for developers to organize and share their snippets.
+By incorporating features from popular projects, CodeClip can improve its snippet organization and sharing capabilities. Enhancements will focus on user interface improvements, integration of AI for better categorization, and secure storage options.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
