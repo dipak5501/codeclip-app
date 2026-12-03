@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Trend Signals
+**Latest:** Enhance CodeClip with AI-Powered Features
 
-By integrating public trend signals, the Code Clipper and Organizer can offer more relevant and efficient code snippet management tools. This will help users find and organize snippets faster, enhancing their coding experience.
+By integrating public trend signals, CodeClip can improve its functionality and user experience through AI-driven features. This will help in organizing code snippets more efficiently and providing relevant suggestions to users.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
