@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with HTTPS Support
+**Latest:** Enhance CodeClip with Trend Signals
 
-To ensure user data is protected, update the local web app to use HTTPS connections. This will align with modern security practices and provide users with a safer experience when sharing code snippets. Additionally, consider integrating AI features that can help in organizing and categorizing code snippets more efficiently.
+By integrating features from popular projects, CodeClip can become more robust and user-friendly. These improvements will help in organizing code snippets more efficiently and sharing them effectively.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
