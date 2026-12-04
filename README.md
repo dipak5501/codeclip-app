@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern AI Features
+**Latest:** Enhance CodeClip with HTTPS Support
 
-By integrating modern AI features, CodeClip can offer smarter code snippet organization and sharing. This will not only improve user experience but also align the app with current technological trends.
+To ensure user data is protected, update the local web app to use HTTPS connections. This will align with modern security practices and provide users with a safer experience when sharing code snippets. Additionally, consider integrating AI features that can help in organizing and categorizing code snippets more efficiently.
 
 See `learning/LATEST.json` and `public/insights.json`.
 

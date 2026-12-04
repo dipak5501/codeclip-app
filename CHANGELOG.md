@@ -6095,3 +6095,21 @@ Signals:
 - Qwen4-35B-A3B
 - How far behind are open-weight models?
 - I quit big tech to build with AI
+
+## 2026-12-04 — web-learn-2026-12-04T18
+
+Enhance CodeClip with HTTPS Support
+
+To ensure user data is protected, update the local web app to use HTTPS connections. This will align with modern security practices and provide users with a safer experience when sharing code snippets. Additionally, consider integrating AI features that can help in organizing and categorizing code snippets more efficiently.
+
+Suggested actions:
+- Implement HTTPS for secure data transmission
+- Integrate AI algorithms for automated snippet organization
+- Create user collections to facilitate better code snippet management
+
+Signals:
+- Keeping HTTPS Connections Safe in Chrome
+- Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)
+- US banks are sharing Social Security numbers with advertising giants Reddit, X
+- Richest 0.01% of Americans now hold their largest share of wealth in US history
+- Avoiding embarrassment is getting expensive
