@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-05T09:35:56.615Z",
-  "featureId": "web-learn-2026-12-05T09",
+  "at": "2026-12-05T12:43:05.171Z",
+  "featureId": "web-learn-2026-12-05T12",
   "slug": "codeclip",
   "idea": {
-    "headline": "Enhance CodeClip with Trend Insights",
-    "summary": "By integrating features from trending projects, CodeClip can become more robust and user-friendly. This includes improving code snippet categorization and search functionality, adding collaboration tools for team projects, and enhancing the snippet sharing process.",
+    "headline": "Enhance CodeClip with Trend Signals",
+    "summary": "By integrating features from popular projects, CodeClip can improve its code snippet management and sharing capabilities. This will make it more user-friendly and efficient for developers.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
-      "score": 8348
+      "score": 8649
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 6752
+      "score": 6812
     },
     {
       "source": "github_search",
       "title": "alesha-pro/llm.asm",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "score": 5919
+      "score": 5950
     },
     {
       "source": "github_search",
       "title": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
-      "score": 5567
+      "score": 5593
     },
     {
       "source": "github_search",
       "title": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
-      "score": 4883
+      "score": 4890
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 4616
+      "score": 4629
     },
     {
       "source": "github_search",
       "title": "DeadInternetStudios/100x-engineer-skill",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "score": 4349
+      "score": 4389
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 3423
+      "score": 3497
     },
     {
       "source": "github_search",
       "title": "baidu/Unlimited-SVG",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "score": 2884
+      "score": 2895
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 2417
+      "score": 2464
     },
     {
       "source": "github_search",
       "title": "Avaneesh-Inamdar/Stream-Tube-Desktop",
       "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
-      "score": 2255
+      "score": 2264
     },
     {
       "source": "github_search",
       "title": "os6/nospeaker",
       "url": "https://github.com/os6/nospeaker",
-      "score": 2218
+      "score": 2221
     }
   ]
 }
