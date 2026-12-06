@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Trend Signals
+**Latest:** Enhance CodeClip with Trend Insights
 
-By integrating features from popular projects, CodeClip can improve its snippet organization and sharing capabilities. This will make it more user-friendly and efficient for developers to manage their code snippets.
+By integrating public trend signals, CodeClip can better categorize and recommend relevant code snippets to users. This will improve user experience and engagement by providing more targeted content.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
