@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Trend Signals
 
-By integrating features from popular projects, CodeClip can improve its code snippet organization and sharing capabilities. These enhancements will make the app more user-friendly and efficient for developers.
+Integrate features from trending projects to improve code organization and sharing in the local web app, such as better snippet categorization and user collaboration tools.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
