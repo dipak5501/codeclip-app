@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Trend Insights
 
-Integrate real-time trending code snippet categories to help users find relevant snippets faster, and add a feature to suggest related snippets based on user input for better organization.
+By integrating public trend signals, CodeClip can improve its code snippet organization and sharing features, making it more relevant to developers interested in various technologies.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
