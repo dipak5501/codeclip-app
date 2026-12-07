@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Features
+**Latest:** Enhancing CodeClip with Local Security and Offline Capabilities
 
-To keep up with current trends, CodeClip can benefit from integrating real-time collaboration features and improving its user interface. Additionally, adding a snippet version control system will enhance the app’s functionality.
+To improve the security and usability of CodeClip, integrate local encryption for snippets, add offline functionality using LoRa technology, and ensure hardware design principles are followed to prevent RCE exploits.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
