@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Trend Signals
+**Latest:** Enhance CodeClip with Modern Features
 
-By incorporating public trend signals, the Code Snippet Clipper and Organizer can improve user experience and functionality. This will help in organizing code snippets more efficiently and sharing them with others.
+By integrating real-time collaboration and advanced search functionalities, CodeClip can better support developers in managing their code snippets. Adding a dark mode option will also improve user experience for night-time coding sessions.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
