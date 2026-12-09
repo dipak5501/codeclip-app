@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-09T13:20:38.821Z",
-  "featureId": "web-learn-2026-12-09T13",
+  "at": "2026-12-09T16:27:14.787Z",
+  "featureId": "web-learn-2026-12-09T16",
   "slug": "codeclip",
   "idea": {
-    "headline": "Enhance CodeClip with Trend Signals",
-    "summary": "By incorporating public trend signals, the CodeSnip Clipper and Organizer can improve its functionality and user experience. This will help users more effectively organize and share code snippets.",
+    "headline": "Enhance CodeClip with Trend Insights",
+    "summary": "By incorporating public trend signals, the CodeSnip Clipper and Organizer can improve its functionality and user experience. This will help users more effectively organize and share code snippets relevant to current technological trends.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,49 +16,55 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 14829
+      "score": 15161
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 13275
+      "score": 13596
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7796
+      "score": 7812
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6249
+      "score": 6354
     },
     {
       "source": "github_search",
       "title": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 5100
+      "score": 5110
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 4046
+      "score": 4307
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3491
+      "score": 3525
     },
     {
       "source": "github_search",
       "title": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "score": 3359
+      "score": 3405
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 2976
     },
     {
       "source": "github_search",
@@ -70,19 +76,13 @@
       "source": "github_search",
       "title": "ibelick/skills",
       "url": "https://github.com/ibelick/skills",
-      "score": 2859
-    },
-    {
-      "source": "github_search",
-      "title": "RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 2552
+      "score": 2876
     },
     {
       "source": "github_search",
       "title": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 2550
+      "score": 2597
     }
   ]
 }
