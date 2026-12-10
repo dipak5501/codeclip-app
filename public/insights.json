@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T22:39:42.890Z",
+  "updatedAt": "2026-12-10T01:46:35.512Z",
   "app": "Code Snippet Clipper and Organizer",
   "headline": "Enhance CodeClip with Trend Signals",
-  "summary": "By integrating features inspired by public trend signals, the Code Clipper and Organizer can improve user experience and functionality. This will help users more effectively manage their code snippets.",
+  "summary": "By integrating public trend signals, the Code Clipper and Organizer can improve user experience and functionality. This app can benefit from advancements in web development frameworks and tools.",
   "actions": [
     "[object Object]",
     "[object Object]",
@@ -13,37 +13,37 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 15768
+      "score": 15984
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 14004
+      "score": 14228
     },
     {
       "source": "github_search",
       "title": "nvdriver/nvdriver",
       "url": "https://github.com/nvdriver/nvdriver",
-      "score": 7834
+      "score": 7842
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 6499
-    },
-    {
-      "source": "github_search",
-      "title": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "score": 5129
+      "score": 6561
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 4618
+      "score": 4772
+    },
+    {
+      "source": "github_search",
+      "title": "RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "score": 3708
     }
   ]
 }
