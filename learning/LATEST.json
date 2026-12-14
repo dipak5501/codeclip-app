@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-14T02:22:34.649Z",
-  "featureId": "web-learn-2026-12-14T02",
+  "at": "2026-12-14T05:30:01.489Z",
+  "featureId": "web-learn-2026-12-14T05",
   "slug": "codeclip",
   "idea": {
-    "headline": "Enhance CodeClip with Trend Insights",
-    "summary": "By incorporating public trend signals, CodeClip can improve its user experience and functionality. Integrating real-time code snippet categorization and popular language support will help users find relevant snippets faster. Adding a feature to track trending coding challenges can also engage users more deeply.",
+    "headline": "Enhance CodeClip with Public Trend Signals",
+    "summary": "By integrating features from popular local web app projects, CodeClip can improve user experience and functionality. These improvements will make it more efficient for developers to organize and share code snippets.",
     "actions": [
-      "Implement real-time code snippet categorization based on current trends",
-      "Add support for the most popular programming languages as indicated by recent trend signals",
-      "Integrate a module that suggests trending coding challenges or projects"
+      "[object Object]",
+      "[object Object]",
+      "[object Object]"
     ]
   },
   "signals": [
@@ -16,61 +16,61 @@
       "source": "github_search",
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
-      "score": 23697
+      "score": 24189
     },
     {
       "source": "github_search",
       "title": "larpcity/larp",
       "url": "https://github.com/larpcity/larp",
-      "score": 16762
+      "score": 16796
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 11637
+      "score": 11860
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 8296
+      "score": 8529
     },
     {
       "source": "github_search",
       "title": "mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/WSM",
-      "score": 7329
+      "score": 7349
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 7060
+      "score": 7127
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 6293
+      "score": 6357
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "score": 4520
+      "score": 4531
     },
     {
       "source": "github_search",
       "title": "openai/mcpfs",
       "url": "https://github.com/openai/mcpfs",
-      "score": 3910
+      "score": 3921
     },
     {
       "source": "github_search",
       "title": "51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "score": 3783
+      "score": 3810
     },
     {
       "source": "github_search",
@@ -80,9 +80,9 @@
     },
     {
       "source": "github_search",
-      "title": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "score": 3153
+      "title": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "score": 3176
     }
   ]
 }
