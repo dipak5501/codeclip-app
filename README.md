@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Trend Signals
 
-By incorporating public trend signals, the CodeSnip Clipper and Organizer can improve its functionality and user experience. This will help in organizing code snippets more effectively and sharing them within a community of developers.
+By incorporating public trend signals, CodeClip can improve its user experience and functionality. This will help users more effectively organize and share code snippets.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
