@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Trending Features
 
-Integrate real-time collaboration and AI-driven code suggestions to boost user engagement, and add a live demo feature for showcasing snippets.
+By incorporating features from popular local web apps, CodeClip can improve user experience and functionality. These improvements will help in organizing and sharing code snippets more effectively.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
