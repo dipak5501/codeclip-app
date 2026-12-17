@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Features
+**Latest:** Enhance CodeClip with Trending Features
 
-Integrate real-time collaboration and version control to boost productivity, and add a snippet rating system to foster community engagement and quality assurance.
+Integrate real-time collaboration and AI-driven code suggestions to boost user engagement, and add a live demo feature for showcasing snippets.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
