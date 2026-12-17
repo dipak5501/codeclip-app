@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance Codeclip with Modern Features
+**Latest:** Enhance Code Clipper and Organizer
 
-Integrate real-time collaboration and AI-driven code suggestions to boost productivity, and add a dark mode for better readability in low-light environments.
+Integrate real-time code snippet categorization based on popularity trends, add a feature for exporting snippets to popular coding platforms, and implement a collaborative workspace for team projects.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
