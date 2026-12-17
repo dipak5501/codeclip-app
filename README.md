@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern Features
 
-Integrate real-time collaboration tools and AI-driven code suggestions to boost productivity, and add a dark mode for better user experience.
+Integrate real-time collaboration and version control to boost productivity, and add a snippet rating system to foster community engagement and quality assurance.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
