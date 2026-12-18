@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-17T20:56:06.137Z",
-  "featureId": "web-learn-2026-12-17T20",
+  "at": "2026-12-18T00:03:57.699Z",
+  "featureId": "web-learn-2026-12-18T00",
   "slug": "codeclip",
   "idea": {
-    "headline": "Enhance Code Clipper and Organizer",
-    "summary": "Integrate real-time code snippet categorization based on popularity trends, add a feature for exporting snippets to popular coding platforms, and implement a collaborative workspace for team projects.",
+    "headline": "Enhance CodeClip with Modern Features",
+    "summary": "To stay relevant, CodeClip can adopt features from popular repositories like freefall and iDroid to improve user experience and functionality. Enhancements should focus on code snippet categorization and collaboration tools.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,43 +16,43 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 25209
+      "score": 25729
     },
     {
       "source": "github_search",
       "title": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
-      "score": 15418
+      "score": 15485
     },
     {
       "source": "github_search",
       "title": "skuza-oss/vodka",
       "url": "https://github.com/skuza-oss/vodka",
-      "score": 13192
+      "score": 13282
     },
     {
       "source": "github_search",
       "title": "HKUDS/Game-Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "score": 8210
+      "score": 8218
     },
     {
       "source": "github_search",
       "title": "51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "score": 7367
+      "score": 7415
+    },
+    {
+      "source": "github_search",
+      "title": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "score": 4780
     },
     {
       "source": "github_search",
       "title": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "score": 4693
-    },
-    {
-      "source": "github_search",
-      "title": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "score": 4657
     },
     {
       "source": "github_search",
@@ -64,25 +64,25 @@
       "source": "github_search",
       "title": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "score": 3738
+      "score": 3751
     },
     {
       "source": "github_search",
       "title": "anshpay/simbox",
       "url": "https://github.com/anshpay/simbox",
-      "score": 3625
+      "score": 3634
     },
     {
       "source": "github_search",
       "title": "Misakago/langcore-live2d-studio",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "score": 3609
+      "score": 3610
     },
     {
       "source": "github_search",
-      "title": "Covex-Code/covex-neuron",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "score": 3464
+      "title": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "score": 3469
     }
   ]
 }
