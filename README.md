@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Features
+**Latest:** Enhance CodeClip with Trend Signals
 
-Integrate real-time collaboration tools and a more intuitive interface to improve the user experience of CodeClip, making it easier for developers to share and organize code snippets.
+By integrating features from popular projects like freefall and iDroid, CodeClip can improve its code snippet management capabilities and user experience. Enhancements will focus on organizing, sharing, and searching for snippets more efficiently.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
