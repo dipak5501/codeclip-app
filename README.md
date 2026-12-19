@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with AI-Powered Features
 
-Integrate AI-driven code analysis and categorization to improve user experience, and add a snippet recommendation system based on user behavior for better organization and sharing of code snippets.
+By integrating AI-driven code analysis and categorization, CodeClip can offer more efficient organization of code snippets. Additionally, incorporating chatbot support for quick queries will improve user experience.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
