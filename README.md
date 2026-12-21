@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with AI-Powered Features
+**Latest:** Enhance CodeClip with AI-Powered Snippet Analysis
 
-Integrate AI-driven code suggestion and categorization to improve user experience, and incorporate real-time collaboration tools for better teamwork.
+Integrate advanced natural language processing and machine learning to automatically categorize, tag, and suggest relevant snippets. Implement a chatbot feature for quick snippet queries and feedback collection.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
