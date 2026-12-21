@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Public Trend Signals
+**Latest:** Enhance CodeClip with AI-Powered Features
 
-By integrating features from repositories like freefall and rattle, CodeClip can improve its code snippet management capabilities. Adding AI-driven suggestions and real-time collaboration tools will make the app more user-friendly and efficient.
+Integrate AI-driven code suggestion and categorization to improve user experience, and incorporate real-time collaboration tools for better teamwork.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
