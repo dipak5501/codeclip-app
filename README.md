@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with AI-Powered Features
+**Latest:** Enhance CodeClip with Public Trend Signals
 
-By integrating AI-driven analytics and automation, CodeClip can offer smarter code organization and sharing capabilities. This will help users save time and improve their coding efficiency.
+By integrating features from popular projects, CodeClip can improve its snippet organization and sharing capabilities. This will make it more user-friendly and feature-rich for developers looking to manage their code snippets efficiently.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
