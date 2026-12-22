@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Public Trend Signals
 
-By integrating features from popular repositories, CodeClip can improve its snippet organization and sharing capabilities. This will make it more user-friendly and competitive in the coding community.
+By integrating features from repositories like freefall and rattle, CodeClip can offer more advanced code analysis tools and a better user experience. Adding real-time collaboration capabilities inspired by opensky will also make the app more useful for team projects.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
