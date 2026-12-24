@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern Features
 
-Integrate real-time collaboration tools and advanced search functionalities to improve user experience, and adopt a more modern UI design for better usability.
+Integrate real-time collaboration tools and advanced search functionalities to boost user engagement and productivity. Implement a dark mode for better readability in low-light environments, enhancing the overall user experience.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
