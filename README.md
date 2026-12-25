@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Web Features
+**Latest:** Enhance CodeClip with Modern Features
 
-Integrate real-time collaboration tools and dark mode to improve user experience, and leverage AI-driven code suggestions to boost productivity.
+By integrating modern web development trends, CodeClip can offer a more intuitive and efficient experience for developers. Improvements will focus on user interface enhancements, real-time collaboration features, and improved snippet management tools.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
