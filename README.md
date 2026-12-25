@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Features
+**Latest:** Enhance CodeClip with Modern Web Trends
 
-Integrate real-time code snippet categorization and AI-powered recommendations to improve user experience, and add a collaborative feature for team projects.
+Integrate real-time collaboration features inspired by open-ui and bob to boost user engagement. Implement dark mode and accessibility improvements based on opensky's design principles. Add a snippet search bar using fuzzy matching techniques from rattle for better usability.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
