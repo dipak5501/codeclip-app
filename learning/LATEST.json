@@ -1,10 +1,10 @@
 {
-  "at": "2026-12-25T23:21:38.019Z",
-  "featureId": "web-learn-2026-12-25T23",
+  "at": "2026-12-26T02:29:58.621Z",
+  "featureId": "web-learn-2026-12-26T02",
   "slug": "codeclip",
   "idea": {
-    "headline": "Enhance CodeClip with Modern Features",
-    "summary": "Integrate real-time collaboration tools and a dark mode theme to improve user experience, and add a snippet version control system for better management of changes.",
+    "headline": "Enhance CodeClip with Public Trend Signals",
+    "summary": "By integrating features from popular projects like freefall and rattle, CodeClip can improve its user interface and collaboration capabilities. Adding a snippet sharing feature inspired by opensky will also enhance community engagement.",
     "actions": [
       "[object Object]",
       "[object Object]",
@@ -16,73 +16,73 @@
       "source": "github_search",
       "title": "walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
-      "score": 43626
+      "score": 43699
     },
     {
       "source": "github_search",
       "title": "anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
-      "score": 33250
+      "score": 33275
     },
     {
       "source": "github_search",
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "score": 24689
+      "score": 24738
     },
     {
       "source": "github_search",
       "title": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "score": 11664
-    },
-    {
-      "source": "github_search",
-      "title": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "score": 11556
+      "score": 11694
     },
     {
       "source": "github_search",
       "title": "saadkamal/opensky",
       "url": "https://github.com/saadkamal/opensky",
-      "score": 8502
+      "score": 8533
     },
     {
       "source": "github_search",
       "title": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
-      "score": 7809
+      "score": 7839
     },
     {
       "source": "github_search",
       "title": "lymvista/DeskDive",
       "url": "https://github.com/lymvista/DeskDive",
-      "score": 6355
+      "score": 6366
     },
     {
       "source": "github_search",
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "score": 4789
+      "score": 5015
     },
     {
       "source": "github_search",
       "title": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
-      "score": 4605
+      "score": 4675
     },
     {
       "source": "github_search",
       "title": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "score": 4070
+      "score": 4099
     },
     {
       "source": "github_search",
       "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "score": 3799
+      "score": 3812
+    },
+    {
+      "source": "github_search",
+      "title": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "score": 2991
     }
   ]
 }
