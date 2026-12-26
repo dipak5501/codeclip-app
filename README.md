@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Features
+**Latest:** Enhance Codeclip with Modern Trends
 
-Integrate real-time collaboration tools and advanced code formatting options to improve user experience, and add a dark mode for better readability in low-light environments.
+Integrate real-time collaboration features inspired by open-ui and bob to boost user engagement. Adopt smooth animations from smooth for a more seamless user experience. Implement a dark mode similar to yetone/alma to cater to users' preferences.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
