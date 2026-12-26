@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern Features
 
-To stay relevant, CodeClip should adopt modern UI/UX trends and integrate real-time collaboration features. Additionally, incorporating a snippet search functionality based on user tags will improve usability.
+Integrate real-time collaboration tools and advanced code formatting options to improve user experience, and add a dark mode for better readability in low-light environments.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
