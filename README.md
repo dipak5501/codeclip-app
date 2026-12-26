@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Public Trend Signals
+**Latest:** Enhance CodeClip with Modern Trends
 
-By integrating features from popular projects like freefall and rattle, CodeClip can improve its user interface and collaboration capabilities. Adding a snippet sharing feature inspired by opensky will also enhance community engagement.
+Integrate real-time collaboration features and AI-driven code suggestions to improve user experience, and optimize the app for better performance on modern devices.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
