@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Trends
+**Latest:** Enhance CodeClip with Modern Web Trends
 
-Integrate real-time collaboration features and a sleek, modern UI to boost user engagement. Implement dark mode and accessibility improvements for a better user experience. Add version control integration to streamline snippet management.
+Integrate modern web development trends to improve user experience and functionality, ensuring the app remains relevant and efficient for coding snippet management.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
