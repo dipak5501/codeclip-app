@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern Features
 
-Integrate real-time collaboration tools and a dark mode theme to improve user experience, and add a snippet version control system for better organization and history tracking.
+Integrate real-time collaboration and version control to boost productivity, and implement a dark mode for better readability in low-light environments.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
