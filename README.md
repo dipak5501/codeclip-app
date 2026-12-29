@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern UI and Collaboration Features
+**Latest:** Enhance CodeClip with Modern UI/UX
 
-By integrating modern UI elements from projects like Open-UI and Bloodshot, and adding real-time collaboration tools inspired by Rattle, CodeClip can offer a more engaging and efficient coding environment for developers. This will help in organizing code snippets more effectively while fostering better teamwork.
+Integrate smooth scrolling and animation techniques to improve user experience, adopt a minimalist design for better readability, and implement dark mode options to cater to diverse user preferences.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
