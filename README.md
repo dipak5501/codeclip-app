@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern Features
+**Latest:** Enhance CodeClip with Modern UI and Collaboration Features
 
-Integrate real-time collaboration and version control to boost productivity, and implement a dark mode for better readability in low-light environments.
+Integrate modern UI elements to improve user experience, add real-time collaboration features for team coding sessions, and implement a snippet rating system based on community feedback.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
