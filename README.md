@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern UI/UX
+**Latest:** Enhance CodeClip with Modern UI and Collaboration Features
 
-Integrate smooth scrolling and animation techniques to improve user experience, adopt a minimalist design for better readability, and implement dark mode options to cater to diverse user preferences.
+Integrate real-time collaboration tools to allow multiple users to edit snippets simultaneously, improve the user interface for better organization and navigation, and add a dark mode option for enhanced readability in low-light environments.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
