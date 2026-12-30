@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI and Collaboration Features
 
-Integrate real-time collaboration tools to allow users to share and edit code snippets together. Upgrade the user interface to a more modern design, inspired by public trend signals like open-ui and bloodshot, for better usability and aesthetics.
+Integrate a clean, modern user interface inspired by public trend signals to improve usability. Add real-time collaboration tools to facilitate sharing and feedback among developers. Implement a tagging system for better snippet organization.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
