@@ -36,10 +36,8 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern UI and Collaboration Features
+**Latest:** Enhance Code Snippet Clipper and Organizer
 
-Integrate real-time collaboration tools to allow multiple users to edit snippets simultaneously, improve the user interface for better organization and navigation, and add a dark mode option for enhanced readability in low-light environments.
+Improve the user experience of codeclip by integrating modern UI/UX elements, adding real-time collaboration features, and implementing a robust search functionality.
 
 See `learning/LATEST.json` and `public/insights.json`.
-
-
