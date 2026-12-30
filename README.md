@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern UI and Collaboration Features
+**Latest:** Enhance CodeClip with Modern Trends
 
-Integrate a smooth, intuitive user interface inspired by the 'smooth' project to improve usability. Add real-time collaboration capabilities using public signals from 'anthropic/rattle' for shared coding sessions.
+Integrate modern UI/UX elements to improve user engagement and efficiency, implement real-time collaboration features for team projects, and add a snippet search function using advanced indexing techniques.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
