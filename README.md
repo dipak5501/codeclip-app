@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-To better align with current web design trends, improve the user interface and experience of CodeClip. Incorporate features from popular projects to make it more intuitive and visually appealing.
+Integrate smooth scrolling and animations from the 'smooth' project to improve user experience, and adopt a minimalist design inspired by 'bloodshot' for a cleaner interface.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
