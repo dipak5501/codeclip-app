@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern UI/UX
+**Latest:** Enhance CodeClip with Public Trend Signals
 
-Integrate smooth scrolling and animation libraries to improve user experience, and adopt a minimalist design for better code snippet readability. Implement real-time collaboration features using web sockets to allow developers to share and edit snippets in real time.
+By integrating features from popular projects like Smooth and Bloodshot, CodeClip can improve its user experience and functionality. Adding a more intuitive UI and better snippet organization will make it more appealing to developers.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
