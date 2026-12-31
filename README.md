@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-To improve the user experience, integrate smooth scrolling and animations from the 'smooth' project. Implement a minimalist design inspired by 'tinydroid' to ensure a clean interface. Utilize context-aware features from 'blood-browser' for better snippet categorization.
+Integrate smooth scrolling and animations from the 'smooth' project to improve user experience. Implement a minimalist design inspired by 'TinyDroid' for a cleaner interface, and incorporate context-aware features from 'Blood Browser' to enhance snippet organization.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
