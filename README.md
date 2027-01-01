@@ -36,9 +36,9 @@ MIT
 
 This app continuously learns from a **representative** public-web scan on the Mac Studio (not the entire internet).
 
-**Latest:** Enhance CodeClip with Modern UI/UX
+**Latest:** Enhance CodeClip with Public Trend Signals
 
-Integrate smooth scrolling and animation techniques from the 'smooth' project to improve user experience. Implement a dark mode inspired by 'bloodshot' for better readability in low-light environments, and streamline navigation using context-based menus from 'blood-browser'.
+By integrating features from popular projects like Open-UI and Bloodshot, CodeClip can improve its user interface and code snippet management capabilities. Adding a smooth scrolling feature inspired by Smooth can also enhance the user experience.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
