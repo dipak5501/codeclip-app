@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-Integrate smooth scrolling and animation effects to improve user experience, update the color scheme for better readability, and implement a responsive design to ensure compatibility across devices.
+Integrate smooth scrolling and animation techniques from the 'smooth' project to improve user experience. Implement a dark mode inspired by 'bloodshot' for better readability in low-light environments, and streamline navigation using context-based menus from 'blood-browser'.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
