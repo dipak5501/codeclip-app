@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-Integrate smooth scrolling and animations from the 'smooth' project to improve user experience, and adopt a minimalist design inspired by 'bloodshot' for a cleaner interface.
+Integrate smooth scrolling and animation techniques from the 'smooth' project to improve user experience. Adopt a minimalist design inspired by 'bloodshot' for a cleaner interface, and implement responsive layouts using 'open-ui' components.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
