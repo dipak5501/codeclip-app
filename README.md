@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-Integrate smooth scrolling and dynamic content transitions to improve user experience, and implement a minimalist design inspired by yetone/alma for a cleaner interface.
+Integrate smooth scrolling and dynamic content loading to improve user experience, and implement a minimalist design for better readability of code snippets.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
