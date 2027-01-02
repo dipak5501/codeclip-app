@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-Integrate smooth transitions and animations from fursonek/smooth to improve user experience. Utilize context-aware features from context-dot-dev/blood-browser for dynamic content handling, ensuring efficient snippet organization.
+Integrate smooth scrolling and dynamic content transitions to improve user experience, and implement a minimalist design inspired by yetone/alma for a cleaner interface.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
