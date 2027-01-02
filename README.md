@@ -38,7 +38,7 @@ This app continuously learns from a **representative** public-web scan on the Ma
 
 **Latest:** Enhance CodeClip with Modern UI/UX
 
-Integrate smooth scrolling and intuitive navigation inspired by fursonek/smooth to improve user experience. Implement real-time code snippet highlighting using anomalyco/bloodshot for better readability and faster search capabilities.
+Integrate smooth scrolling and bloodshot-style animations for a more engaging user experience, and adopt Alma's minimalistic design principles to improve code snippet organization.
 
 See `learning/LATEST.json` and `public/insights.json`.
 
